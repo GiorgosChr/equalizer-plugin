@@ -8,7 +8,8 @@
 
 | Gesture on the graph | Effect |
 |---|---|
-| Double-click | Add a band |
+| Double-click the background | Add a band |
+| Double-click a node | Reset its gain |
 | Drag a node | Frequency and gain; Shift keeps the gain, Alt keeps the frequency, Cmd/Ctrl moves finely |
 | Scroll wheel | Q |
 | Right-click a node | Type, reset gain, remove |
